@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101d50"><title>高数冒险岛 · 微积分世界</title>
+<style>
+:root{--night:#101d50;--blue:#263f88;--sky:#9ddcff;--cream:#fff8df;--gold:#ffd978;--ink:#17234b;--mint:#a8f0d2;--pink:#ffb6d2}*{box-sizing:border-box}body{margin:0;color:var(--cream);font-family:ui-rounded,"PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(ellipse at 20% 5%,#3556a2 0,#1b2b68 34%,#10183e 75%);min-height:100vh}button{font:inherit;cursor:pointer}.shell{max-width:1080px;margin:auto;padding:20px 16px 48px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-weight:900;letter-spacing:1px;font-size:19px}.tag{font-size:12px;color:#c5d7ff;border:1px solid #6c83c5;border-radius:20px;padding:7px 11px}.hero{margin:22px 0 18px;padding:24px;border:2px solid #8da7ee;border-radius:18px;background:linear-gradient(130deg,#283f88dd,#182657ee);box-shadow:0 10px 0 #0b1438,0 0 28px #8bb9ff22;position:relative;overflow:hidden}.hero:after{content:'✦   ·    ✧       ·  ✦';position:absolute;right:18px;top:15px;color:#a6d9ff;letter-spacing:9px;font-size:18px}.eyebrow{color:var(--mint);font-size:12px;letter-spacing:2px}.hero h1{font-size:clamp(26px,5vw,42px);margin:10px 0}.hero p{color:#d5e1ff;line-height:1.7;margin:0;max-width:680px}.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.stat{background:#111c49aa;border:1px solid #6378b5;padding:9px 13px;border-radius:12px;font-size:13px}.layout{display:grid;grid-template-columns:260px 1fr;gap:16px}.panel{background:#fff8e9;color:var(--ink);border:3px solid #d5c9a7;border-radius:16px;box-shadow:0 7px 0 #090f2c;padding:18px}.map h2,.lesson h2{margin:0 0 12px}.map p{font-size:13px;color:#58617d;line-height:1.6}.island{display:block;width:100%;text-align:left;border:2px solid #c7c0a9;background:#fffdf5;border-radius:12px;padding:12px;margin:10px 0;color:var(--ink)}.island.active{border-color:#5074cf;background:#eaf1ff;box-shadow:inset 4px 0 #5074cf}.island:disabled{opacity:.55;cursor:not-allowed}.island small{display:block;color:#69728d;margin-top:4px}.progress{height:9px;background:#d9dce8;border-radius:20px;overflow:hidden;margin:12px 0}.progress span{display:block;height:100%;background:linear-gradient(90deg,#6e8eff,#5ed5b1);width:0;transition:.3s}.lesson .chapter{font-size:12px;color:#536ba8;font-weight:800;letter-spacing:1px}.lesson h2{font-size:24px}.lesson p{line-height:1.8}.story{background:#edf4ff;border-left:4px solid #6c8ce0;padding:13px 15px;border-radius:9px;line-height:1.75}.formula{font-family:Georgia,serif;text-align:center;font-size:clamp(21px,4vw,30px);padding:17px 8px;margin:15px 0;background:#f0edff;border:1px dashed #9b91d2;border-radius:12px;color:#25356e}.steps{padding-left:20px;line-height:1.9}.callout{background:#fff1cf;border:1px solid #e8c66c;padding:12px;border-radius:10px;font-size:14px;line-height:1.7}.question{margin-top:20px;border-top:2px dashed #d4d0c3;padding-top:16px}.answers{display:grid;gap:9px}.answer{background:white;border:2px solid #c9cbd8;border-radius:10px;padding:12px;text-align:left;color:var(--ink)}.answer:hover{border-color:#718de0}.answer.correct{background:#e2fff0;border-color:#4dbb8b}.answer.wrong{background:#fff0f2;border-color:#e78b9d}.feedback{min-height:48px;margin:12px 0;font-size:14px;line-height:1.65}.primary{border:0;background:linear-gradient(90deg,#526fe0,#3452b6);color:white;padding:12px 18px;border-radius:11px;font-weight:800;box-shadow:0 4px 0 #1b2e75}.primary:disabled{opacity:.4;cursor:not-allowed}.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.muted{color:#717991;font-size:12px}.footer{text-align:center;color:#aabbe9;font-size:12px;margin-top:24px}.hidden{display:none!important}@media(max-width:760px){.layout{grid-template-columns:1fr}.map{order:2}.lesson{order:1}.hero{padding:20px}.shell{padding:14px 12px 36px}}
+</style></head>
+<body><main class="shell">
+<header class="top"><div class="brand">✦ 高数冒险岛</div><div class="tag">CALCULUS QUEST · 第四章</div></header>
+<section class="hero"><div class="eyebrow">WELCOME, LITTLE EXPLORER</div><h1>微积分世界：不定积分</h1><p>从理解一个概念开始，慢慢修复知识地图。这里不比速度，只记录你真正学会了什么。</p><div class="stats"><div class="stat">⭐ 星星 <b id="stars">0</b></div><div class="stat">📖 已掌握 <b id="mastered">0</b> / 3</div><div class="stat">💾 自动存档：本设备</div></div></section>
+<div class="layout"><aside class="panel map"><h2>🗺️ 知识地图</h2><p>第四章 · 不定积分<br>按照课件顺序探索三个区域。</p><div class="progress"><span id="bar"></span></div>
+<button class="island active" id="nav1" onclick="showLesson(1)">🌱 4.1 原函数与不定积分<small>当前开放 · 概念与性质</small></button>
+<button class="island" id="nav2" disabled>🌙 4.2 换元积分法<small>完成前一关后解锁</small></button>
+<button class="island" id="nav3" disabled>🏰 4.3 分部积分法<small>等待探索</small></button>
+<div class="callout">🎒 冒险提示：看懂讲解只是第一步。答对检查题，才会点亮本关星星。</div>
+</aside>
+<section class="panel lesson" id="lesson">
+<div class="chapter">第一站 · 4.1 不定积分的概念及性质</div><h2>🌱 先认识「原函数」</h2>
+<div class="story">想象你知道一辆车的<strong>速度变化规律</strong>，却想反过来找它的位置变化函数。微分像是“从函数找变化率”；积分则常常是在反方向寻找一个函数。这个反方向的起点，就是原函数。</div>
+<p><strong>先别急着背定义。</strong> 看一个最简单的例子：</p>
+<div class="formula">F(x) = x²　→　F′(x) = 2x</div>
+<p>因为对 <b>x²</b> 求导，结果是 <b>2x</b>。所以我们说：<b>x² 是 2x 的一个原函数。</b></p>
+<div class="callout">课件里的正式定义：若函数 F(x) 在区间 I 上可导，并且 F′(x)=f(x)，那么 F(x) 就是 f(x) 在区间 I 上的一个原函数。</div>
+<h3>为什么说「一个」原函数？</h3>
+<p>因为 <b>x² + 6</b> 求导也等于 2x。常数求导会变成 0，所以加上任何常数，都不会改变导数。</p>
+<div class="formula">(x² + C)′ = 2x</div>
+<p>因此，2x 不只有一个原函数，而是一整族：<b>x² + C</b>。</p>
+<div class="question"><h3>🧩 检查一下：你真的理解了吗？</h3><p>如果 F(x)=x³，那么它的导数 f(x) 是多少？</p>
+<div class="answers" id="answers"><button class="answer" onclick="check(0)">A. 3x</button><button class="answer" onclick="check(1)">B. x²</button><button class="answer" onclick="check(2)">C. 3x²</button><button class="answer" onclick="check(3)">D. x³ + C</button></div><div class="feedback" id="feedback" aria-live="polite">提示：幂函数求导时，指数先乘到前面，再把指数减 1。</div>
+<div class="row"><span class="muted" id="status">答对后可获得 ⭐ 1</span><button class="primary" id="next" disabled onclick="finishLesson()">完成本关</button></div></div>
+</section></div><div class="footer">✧ 你的学习进度会自动保存在当前浏览器。跨设备同步将在云端账号接入后启用。 ✧</div>
+</main>
+<script>
+const KEY='calculus-island-save-v1';let save={stars:0,mastered:[],attempted:false};try{save={...save,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){}
+function persist(){localStorage.setItem(KEY,JSON.stringify(save));render()}
+function render(){document.getElementById('stars').textContent=save.stars;document.getElementById('mastered').textContent=save.mastered.length;document.getElementById('bar').style.width=(save.mastered.length/3*100)+'%';if(save.mastered.includes(1)){document.getElementById('nav1').classList.add('active');document.getElementById('nav2').disabled=false;document.getElementById('nav2').innerHTML='🌙 4.2 换元积分法<small>已解锁 · 第一类与第二类换元</small>';}}
+function check(i){const btns=[...document.querySelectorAll('.answer')];btns.forEach((b,j)=>{b.classList.remove('correct','wrong');if(j===2)b.classList.add('correct');if(j===i&&i!==2)b.classList.add('wrong');b.disabled=true});const f=document.getElementById('feedback');if(i===2){f.innerHTML='🎉 正确！幂函数求导：指数 3 乘到前面，指数变成 2，所以 (x³)′=3x²。你找到了原函数和导数之间的方向关系。';document.getElementById('next').disabled=false;document.getElementById('status').textContent='⭐ 很好！可以完成本关了。'}else{f.innerHTML='还差一点。正确答案是 C：3x²。因为 (x³)′=3x²。记住：指数先乘下来，再减 1。';document.getElementById('next').disabled=false;document.getElementById('status').textContent='看懂解析后，也可以完成本关；之后会安排复习题。'}}
+function finishLesson(){if(!save.mastered.includes(1)){save.mastered.push(1);save.stars+=1}persist();document.getElementById('feedback').innerHTML='🌟 本关已记录！下一步我们会继续学：不定积分的记号 ∫f(x)dx=F(x)+C，以及为什么最后一定要加 C。';document.getElementById('next').textContent='已完成 ✓';document.getElementById('next').disabled=true;}
+function showLesson(n){if(n!==1)return;document.getElementById('lesson').scrollIntoView({behavior:'smooth'})}render();
+</script></body></html>
