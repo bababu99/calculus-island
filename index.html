@@ -36,6 +36,7 @@ const lessons=[
 ,{g:"3.5 函数最值与经济应用",t:"经济最优化：成本、利润、库存",body:`<p>先把实际问题建模为目标函数，再求导找候选最优点，最后结合产量、价格等约束解释结果。常见目标：平均成本最低、利润最大、库存与准备费总和最低、定价收入最大。</p>`,ex:`<b>课件例题：平均成本最低。</b>C(q)=4000+300q+0.001q²，平均成本 AC=4000/q+300+0.001q。令 AC′=0 得 q=2000，平均成本为 304 元。<p><b>课件例题：最佳批量。</b>年需求 8000 件，每批准备费 1000 元、每件年库存费 1 元，总费用为 8,000,000/x+x/2，最优批量 4000 件。</p>`,q:"利润函数应写成？",o:["总收益+总成本","总收益−总成本","总成本/产量","价格−销量"],a:1,why:"利润等于总收益减去总成本。",hint:"先分别写出收入与成本。"}
 
 ];
+lessons.sort((a,b)=>Number(a.g[0])-Number(b.g[0]) || a.g.localeCompare(b.g,"zh-CN"));
 const KEY="calculus-island-ch3-ch4-v1";let save={completed:[],stars:0};try{save={...save,...JSON.parse(localStorage.getItem(KEY)||"{}")}}catch(e){}let current=0,answered=false;
 function persist(){localStorage.setItem(KEY,JSON.stringify(save));document.getElementById("stars").textContent=save.stars;document.getElementById("done").textContent=save.completed.length;document.getElementById("bar").style.width=(save.completed.length/lessons.length*100)+"%";renderNav()}
 function renderNav(){let out="",last="";lessons.forEach((l,i)=>{if(l.g!==last){out+='<div class="group">'+l.g+'</div>';last=l.g}out+='<button class="island '+(i===current?'active':'')+'" onclick="openLesson('+i+')">'+(save.completed.includes(i)?'⭐':'✦')+' '+(i+1)+'. '+l.t+'</button>'});document.getElementById("nav").innerHTML=out}
